@@ -1,4 +1,4 @@
-# Timetable Tetris — weekly puzzle planner
+# Timetable Tetris — weekly planner
 
 Timetable Tetris is a lightweight weekly planner. Click a calendar slot to add an activity, then drag blocks to move them across days and times.
 
